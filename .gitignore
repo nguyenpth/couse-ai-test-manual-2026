@@ -15,4 +15,4 @@ reports/
 *.mp4
 *.avi
 *.zip
-*.iml
+*.iml.DS_Store
