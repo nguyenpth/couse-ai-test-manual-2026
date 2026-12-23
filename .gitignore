@@ -16,3 +16,4 @@ reports/
 *.avi
 *.zip
 *.iml
+.DS_Store
