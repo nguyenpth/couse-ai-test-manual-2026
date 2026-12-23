@@ -1,0 +1,1 @@
+tạo cho tôi case đang lý tài khoản
