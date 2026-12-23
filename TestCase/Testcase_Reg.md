@@ -1,1 +1,1 @@
-tạo cho tôi case đang lý tài khoản
+tạo cho tôi case đăng lý tài khoản
